@@ -291,3 +291,26 @@ a:hover{color:var(--ink)}
 .share-memory .share-note{font-size:.9rem;color:var(--muted)}
 .share-memory .cta-row{margin-top:1.25rem}
 @media (max-width:600px){.share-memory{padding:1.5rem 1.3rem}}
+
+
+/* New photographs and the Bristol book launch film */
+.photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;max-width:var(--measure);margin:2rem 0 2.5rem}
+.photo-pair figure,.family-photos figure,.photo-feature figure{margin:0}
+.photo-pair a{display:block}
+.photo-pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.photo-pair img.focus-top{object-position:50% 22%}
+.photo-pair figcaption,.family-photos figcaption,.photo-feature figcaption{font-size:.85rem;color:var(--muted);margin-top:.55rem}
+.launch-block{display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem);align-items:center;background:var(--navy);color:#e7eaef;border-radius:var(--radius-lg);padding:clamp(1.3rem,3vw,2.2rem);margin:0 0 1.5rem;max-width:56rem;box-shadow:var(--shadow-lg)}
+.launch-block .section-kicker{color:var(--brass)}
+.launch-block h2{margin-top:0;color:#fff}
+.launch-block p{max-width:none;color:#d5dae2}
+.launch-block .video-meta{font-size:.85rem;color:#93a0b3}
+.launch-video{margin:0}
+.launch-video video{display:block;width:100%;height:auto;max-height:34rem;border-radius:10px;background:#050a10;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.family-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;max-width:56rem;margin:1rem 0 2.5rem}
+.family-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.photo-feature{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:1.1rem;margin:0 0 1.6rem}
+.photo-feature a{display:block}
+.photo-feature img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:var(--radius);box-shadow:var(--shadow)}
+@media (max-width:52rem){.launch-block{grid-template-columns:1fr}.launch-video{max-width:18rem;margin-inline:auto}}
+@media (max-width:36rem){.photo-pair,.family-photos{grid-template-columns:1fr}.photo-pair img{aspect-ratio:4/5}}
