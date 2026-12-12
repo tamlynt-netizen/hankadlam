@@ -312,6 +312,9 @@ a:hover{color:var(--ink)}
 .photo-feature{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:1.1rem;margin:0 0 1.6rem}
 .photo-feature a{display:block}
 .photo-feature img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:var(--radius);box-shadow:var(--shadow)}
+.photo-feature figure.wide{grid-column:span 2}
+.photo-feature figure.wide img{aspect-ratio:16/9;object-position:50% 50%}
+@media (max-width:36rem){.photo-feature figure.wide{grid-column:span 1}}
 @media (max-width:52rem){.launch-block{grid-template-columns:1fr}.launch-video{max-width:18rem;margin-inline:auto}}
 @media (max-width:36rem){.photo-pair,.family-photos{grid-template-columns:1fr}.photo-pair img{aspect-ratio:4/5}}
 
