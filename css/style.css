@@ -335,3 +335,6 @@ a:hover{color:var(--ink)}
 .wartime-photos figcaption,.wartime-wide figcaption{font-size:.85rem;color:var(--muted);margin-top:.55rem}
 .wartime-wide{max-width:40rem;margin:0 0 1.8rem!important}
 @media (max-width:36rem){.wartime-photos{grid-template-columns:1fr}.wartime-portrait{max-width:20rem}}
+
+/* Lightbox: enlarge small archive photographs without changing their proportions */
+.lightbox img.lb-small{width:min(640px,86vw);height:auto;max-width:86vw;max-height:72vh;object-fit:contain}

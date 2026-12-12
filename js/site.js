@@ -56,7 +56,9 @@
   function show(i) {
     index = (i + list.length) % list.length;
     var a = list[index];
+    img.classList.remove("lb-small");
     img.src = a.getAttribute("href");
+    fitSmall();
     var title = a.getAttribute("data-title") || a.getAttribute("data-caption") || a.getAttribute("title") || "";
     var meta = a.getAttribute("data-meta") || "";
     img.alt = title || "Enlarged picture";
@@ -65,6 +67,14 @@
     if (meta) { var m = document.createElement("span"); m.className = "lm"; m.textContent = meta; caption.appendChild(m); }
     count.textContent = (index + 1) + " of " + list.length;
     btnPrev.hidden = btnNext.hidden = list.length < 2;
+  }
+  /* Small archive photographs (for example 120 x 90 thumbnails) are enlarged to a comfortable viewing size. */
+  function fitSmall() {
+    var done = function () {
+      var w = img.naturalWidth, h = img.naturalHeight;
+      img.classList.toggle("lb-small", !!w && Math.max(w, h) < 480);
+    };
+    if (img.complete && img.naturalWidth) done(); else img.onload = done;
   }
   function open(a) {
     lastFocus = document.activeElement;
