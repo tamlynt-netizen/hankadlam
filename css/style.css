@@ -341,3 +341,5 @@ a:hover{color:var(--ink)}
 
 /* Lightbox: enlarge small archive photographs without changing their proportions */
 .lightbox img.lb-small{width:min(640px,86vw);height:auto;max-width:86vw;max-height:72vh;object-fit:contain}
+
+[id]{scroll-margin-top:calc(var(--header-h) + 1.5rem)}
