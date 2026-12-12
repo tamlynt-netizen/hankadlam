@@ -283,3 +283,11 @@ a:hover{color:var(--ink)}
   .photo-grid{grid-template-columns:repeat(3,1fr)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Share a memory or photograph */
+.share-memory{max-width:var(--measure);margin:3rem 0 0;background:#fff;border:1px solid var(--line);border-top:4px solid var(--brass);border-radius:var(--radius-lg);padding:2rem 2.2rem;box-shadow:var(--shadow)}
+.share-memory h2{margin:.2rem 0 .8rem}
+.share-memory p{color:var(--ink-2)}
+.share-memory .share-note{font-size:.9rem;color:var(--muted)}
+.share-memory .cta-row{margin-top:1.25rem}
+@media (max-width:600px){.share-memory{padding:1.5rem 1.3rem}}
